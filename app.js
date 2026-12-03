@@ -527,28 +527,6 @@ const EXPECTATION_TAILS = {
 };
 
 const DIPLOMA_GALLERY_DATA = {
-  msu: {
-    title: "МГУ имени М.В. Ломоносова — Факультет психологии",
-    subtitle: "Диплом о профессиональной переподготовке ПП МГУ № 013558 (702 часа, 2020–2022)",
-    pages: [
-      {
-        src: "assets/diplomas/msu_diploma.jpg",
-        caption: "Диплом ПП МГУ № 013558 (рег. № 11722с9174 от 10.09.2022) — Факультет психологии МГУ им. М.В. Ломоносова, программа «Психологическое консультирование и психодиагностика личности»."
-      },
-      {
-        src: "assets/diplomas/msu_supplement_1.jpg",
-        caption: "Приложение к диплому ПП МГУ № 013558 — 702 аудиторных часа."
-      },
-      {
-        src: "assets/diplomas/msu_supplement_2.jpg",
-        caption: "Перечень 21 дисциплины в МГУ и защита аттестационной работы на «отлично»."
-      },
-      {
-        src: "assets/diplomas/msu_cover.jpg",
-        caption: "Титульный разворот диплома МГУ имени М.В. Ломоносова."
-      }
-    ]
-  },
   hse: {
     title: "НИУ «Высшая школа экономики» (НИУ ВШЭ) — Магистратура",
     subtitle: "Очная магистратура 37.04.01 Психология, диплом магистра 107704 0563961 (2024)",
@@ -571,55 +549,35 @@ const DIPLOMA_GALLERY_DATA = {
       }
     ]
   },
-  ta: {
-    title: "Транзактный анализ — Европейская программа ЕАТА / СОТА",
-    subtitle: "Сертификаты EATA TA 101, программа СОТА/ЕАТА и групповая терапия",
+  msu: {
+    title: "МГУ имени М.В. Ломоносова — Факультет психологии",
+    subtitle: "Диплом о профессиональной переподготовке ПП МГУ № 013558 (702 часа, 2020–2022)",
     pages: [
       {
-        src: "assets/diplomas/sita_eata_year2.jpg",
-        caption: "Сертификат СОТА / SITA: 2-й курс 4-летней Европейской программы обучения транзактному анализу (супервизор — д.м.н. Т.В. Агибалова)."
+        src: "assets/diplomas/msu_diploma.jpg",
+        caption: "Диплом ПП МГУ № 013558 (рег. № 11722с9174 от 10.09.2022) — Факультет психологии МГУ им. М.В. Ломоносова, программа «Психологическое консультирование и психодиагностика личности»."
       },
       {
-        src: "assets/diplomas/sita_eata_year1.jpg",
-        caption: "Сертификат СОТА / ЕАТА: 1-й курс (112 часов подготовки и супервизии)."
+        src: "assets/diplomas/msu_supplement_1.jpg",
+        caption: "Приложение к диплому ПП МГУ № 013558 — 702 аудиторных часа."
       },
       {
-        src: "assets/diplomas/eata_ta101.jpg",
-        caption: "Официальный сертификат Европейской Ассоциации Транзактного Анализа (EATA TA 101 Certificate)."
+        src: "assets/diplomas/msu_supplement_2.jpg",
+        caption: "Перечень 21 дисциплины в МГУ и защита аттестационной работы на «отлично»."
       },
       {
-        src: "assets/diplomas/sota_group_84h.jpg",
-        caption: "Сертификат СОТА: 84 часа участия в терапевтической группе по теме «Взаимоотношения»."
+        src: "assets/diplomas/msu_cover.jpg",
+        caption: "Титульный разворот диплома МГУ имени М.В. Ломоносова."
       }
     ]
   },
-  trauma: {
-    title: "Травматерапия: ДПДГ (EMDR), Метод FLASH и Somatic Experiencing",
-    subtitle: "Центр SOLWI терапии и международная программа Galit Serebrenick-Hai",
+  addictions: {
+    title: "Психотерапия зависимостей и созависимости — МИР-ТА",
+    subtitle: "Диплом о повышении квалификации № Д-НК-00464 (40 ак. часов, д.м.н. Д.И. Шустов и д.м.н. Т.В. Агибалова)",
     pages: [
       {
-        src: "assets/diplomas/solwi_emdr_50h.jpg",
-        caption: "Сертификат Центра SOLWI терапии: Метод десенсибилизации и переработки травм Ф. Шапиро (ДПДГ / EMDR), 50 часов."
-      },
-      {
-        src: "assets/diplomas/serebrenick_healing_trauma_128h.jpg",
-        caption: "Сертификат Serebrenick-Hai Therapy Services: 3-модульная программа «Healing Trauma» (128 часов)."
-      },
-      {
-        src: "assets/diplomas/serebrenick_body_32h.jpg",
-        caption: "Сертификат «Short Term Trauma Therapy: Dialogue with the Body» (32 часа)."
-      },
-      {
-        src: "assets/diplomas/solwi_trauma_16h.jpg",
-        caption: "Сертификат «Техники SOLWI терапии в работе с Травмой Насилия» (16 часов)."
-      },
-      {
-        src: "assets/diplomas/solwi_flash_7h.jpg",
-        caption: "Сертификат «Метод FLASH» — бережная переработка тяжелых воспоминаний без погружения в травмирующий аффект."
-      },
-      {
-        src: "assets/diplomas/sota_trauma_violence.jpg",
-        caption: "Сертификат СОТА: «Психотерапия с клиентами, пережившими жестокое обращение и сексуализированное насилие»."
+        src: "assets/diplomas/mir_ta_addictions_40h.jpg",
+        caption: "Диплом МИР-ТА № Д-НК-00464 (40 ак. часов теории, практики и супервизии)."
       }
     ]
   },
@@ -633,33 +591,35 @@ const DIPLOMA_GALLERY_DATA = {
       }
     ]
   },
-  addictions: {
-    title: "Психотерапия зависимостей и созависимости",
-    subtitle: "Диплом МИР-ТА № Д-НК-00464 (40 ак. часов, д.м.н. Д.И. Шустов и д.м.н. Т.В. Агибалова)",
+  solwi: {
+    title: "Травматерапия: ДПДГ (EMDR), Метод FLASH и SOLWI",
+    subtitle: "Центр SOLWI терапии (Санкт-Петербург) — 73 часа профильной подготовки",
     pages: [
       {
-        src: "assets/diplomas/mir_ta_addictions_40h.jpg",
-        caption: "Диплом МИР-ТА № Д-НК-00464 (40 ак. часов теории, практики и супервизии)."
+        src: "assets/diplomas/solwi_emdr_50h.jpg",
+        caption: "Сертификат Центра SOLWI терапии: Метод десенсибилизации и переработки травм Ф. Шапиро (ДПДГ / EMDR), 50 часов."
+      },
+      {
+        src: "assets/diplomas/solwi_trauma_16h.jpg",
+        caption: "Сертификат «Техники SOLWI терапии в работе с Травмой Насилия» (16 часов)."
+      },
+      {
+        src: "assets/diplomas/solwi_flash_7h.jpg",
+        caption: "Сертификат «Метод FLASH» — бережная переработка тяжелых воспоминаний без погружения в травмирующий аффект."
       }
     ]
   },
-  money: {
-    title: "Психотерапия денежных запросов",
-    subtitle: "Сертификат обучающего курса (33 часа)",
+  sota: {
+    title: "Дополнительные программы СОТА",
+    subtitle: "Санкт-Петербургская организация транзактного анализа — групповая терапия и работа с травмой",
     pages: [
       {
-        src: "assets/diplomas/money_requests_33h.jpg",
-        caption: "Сертификат курса «Психотерапия денежных запросов» (33 часа теории, супервизии и практики)."
-      }
-    ]
-  },
-  shame: {
-    title: "Психотерапия стыда",
-    subtitle: "Сертификат специализированного семинара (18 часов)",
-    pages: [
+        src: "assets/diplomas/sota_group_84h.jpg",
+        caption: "Сертификат СОТА: 84 часа участия в терапевтической группе по теме «Взаимоотношения»."
+      },
       {
-        src: "assets/diplomas/shame_therapy_18h.jpg",
-        caption: "Сертификат обучающего семинара «Психотерапия стыда» (18 часов теории, супервизии и практики)."
+        src: "assets/diplomas/sota_trauma_violence.jpg",
+        caption: "Сертификат СОТА: «Психотерапия с клиентами, пережившими жестокое обращение и сексуализированное насилие»."
       }
     ]
   }
@@ -679,12 +639,13 @@ const LEGAL_DOCUMENTS = {
         <p style="margin-bottom: 14px;">Настоящая Политика конфиденциальности и обработки персональных данных определяет порядок обработки <strong>ИП Шоу Верой Александровной</strong> (ИНН 621102823501, ОГРНИП 324508100137880) персональных данных Пользователей сайта.</p>
         <h3 style="margin-bottom: 6px;">2. Категории и цели обработки данных</h3>
         <p style="margin-bottom: 14px;"><strong>Цель:</strong> обработка заявок и обращений Пользователей, установление связи для заключения и исполнения договора оказания консультационных услуг.<br>
-        <strong>Перечень данных:</strong> имя, телефон, электронная почта, никнейм в Telegram и Instagram, файлы cookie.<br>
+        <strong>Перечень данных:</strong> имя, электронная почта, никнейм в Telegram и Instagram*, файлы cookie.<br>
         <strong>Срок хранения:</strong> до отзыва согласия либо 5 (пять) лет.</p>
         <h3 style="margin-bottom: 6px;">3. Реквизиты Оператора</h3>
-        <p><strong>ИП Шоу Вера Александровна</strong><br>
+        <p style="margin-bottom: 10px;"><strong>ИП Шоу Вера Александровна</strong><br>
         ОГРНИП: 324508100137880 · ИНН: 621102823501<br>
-        Email: <a href="mailto:Smirnova.vera@gmail.com">Smirnova.vera@gmail.com</a> · Тел.: <a href="tel:+79856463870">+7 985 646-38-70</a></p>
+        Email: <a href="mailto:Smirnova.vera@gmail.com">Smirnova.vera@gmail.com</a> · Telegram: <a href="https://t.me/psy_vera_shaw" target="_blank" rel="noopener">@psy_vera_shaw</a></p>
+        <p style="font-size: 12px; color: var(--muted);">* Instagram принадлежит компании Meta Platforms Inc., деятельность которой признана экстремистской и запрещена на территории РФ.</p>
       </div>
     `
   },
@@ -699,11 +660,12 @@ const LEGAL_DOCUMENTS = {
         </p>
         <p style="margin-bottom: 12px;">Подтверждая свою полную дееспособность, я даю согласие на обработку персональных данных Оператору – <strong>ИП Шоу Вере Александровне (ИНН 621102823501)</strong>:</p>
         <ul style="padding-left: 20px; margin-bottom: 12px;">
-          <li>имя, номер мобильного телефона, адрес электронной почты;</li>
-          <li>никнейм в мессенджере Telegram и социальной сети Instagram;</li>
+          <li>имя, адрес электронной почты;</li>
+          <li>никнейм в мессенджере Telegram и социальной сети Instagram*;</li>
           <li>файлы технологии Cookies.</li>
         </ul>
-        <p>Обработка осуществляется в течение 5 (пяти) лет либо до момента отзыва Согласия путём направления письменного уведомления на адрес <a href="mailto:Smirnova.vera@gmail.com">Smirnova.vera@gmail.com</a>.</p>
+        <p style="margin-bottom: 10px;">Обработка осуществляется в течение 5 (пяти) лет либо до момента отзыва Согласия путём направления письменного уведомления на адрес <a href="mailto:Smirnova.vera@gmail.com">Smirnova.vera@gmail.com</a>.</p>
+        <p style="font-size: 12px; color: var(--muted);">* Instagram принадлежит компании Meta Platforms Inc., деятельность которой признана экстремистской и запрещена на территории РФ.</p>
       </div>
     `
   }
@@ -1855,7 +1817,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const yasnoFormatMetaText = document.getElementById("yasnoFormatMetaText");
   const sessionFormatHiddenInput = document.getElementById("sessionFormatHiddenInput");
   const bookingEmailInput = document.getElementById("bookingEmailInput");
-  const bookingPhoneInput = document.getElementById("bookingPhoneInput");
+  const bookingTelegramInput = document.getElementById("bookingTelegramInput");
   const bookingEmailLabel = document.getElementById("bookingEmailLabel");
   const wizardStep4Heading = document.getElementById("wizardStep4Heading");
   const wizardChipFormat = document.getElementById("wizardChipFormat");
@@ -1959,7 +1921,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (yasnoFormatMetaText) {
       yasnoFormatMetaText.textContent = isOnline
         ? "Видеосвязь Zoom"
-        : "Очно · кабинет в центре Москвы";
+        : "Очно · кабинет в ЦАО";
     }
     if (sessionFormatHiddenInput) {
       sessionFormatHiddenInput.value = chosenFormat;
@@ -1972,20 +1934,20 @@ document.addEventListener("DOMContentLoaded", () => {
     if (bookingEmailLabel) {
       bookingEmailLabel.textContent = isOnline
         ? "Ваша почта (пришлём ссылку на Zoom и приглашение в календарь)"
-        : "Ваша почта (пришлём точный адрес кабинета в Москве и памятку)";
+        : "Ваша почта (пришлём точный адрес кабинета в ЦАО и памятку)";
     }
     if (primaryBookingBtn) {
       primaryBookingBtn.textContent = isOnline
         ? "Подтвердить запись и получить ссылку Zoom →"
-        : "Подтвердить очную встречу в Москве →";
+        : "Подтвердить очную встречу в ЦАО →";
     }
     updateYasnoButtonAndSummary();
   }
 
   function updateYasnoButtonAndSummary() {
     const isOnline = chosenFormat !== "moscow";
-    const formatShort = isOnline ? "Онлайн (Zoom)" : "Очно в Москве";
-    const formatTiny = isOnline ? "Онлайн" : "Очно · МСК";
+    const formatShort = isOnline ? "Онлайн (Zoom)" : "Очно · ЦАО";
+    const formatTiny = isOnline ? "Онлайн" : "Очно · ЦАО";
     const summaryText = `${chosenDateLabel} в ${chosenTimeSlot}`;
 
     if (wizardChipFormat) {
@@ -2212,14 +2174,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const formData = new FormData(bookingForm);
       const clientEmail = (formData.get("clientEmail") || "").toString().trim();
-      const clientPhone = (formData.get("clientPhone") || "").toString().trim();
-      const clientContact = [clientEmail, clientPhone].filter(Boolean).join(" · ");
+      const clientTelegram = (formData.get("clientTelegram") || "").toString().trim();
+      const clientContact = [clientEmail, clientTelegram].filter(Boolean).join(" · ");
       const sessionFormat = (formData.get("sessionFormat") || "online").toString();
       const isOnline = sessionFormat !== "moscow";
 
       const formatLabel = isOnline
-        ? "Онлайн в Zoom (60 мин)"
-        : "Очно в центре Москвы (60 мин)";
+        ? "Онлайн в Zoom (1 ч 15 мин)"
+        : "Очно в ЦАО (1 ч 15 мин)";
 
       const customVal = customExpectInput ? customExpectInput.value.trim() : "";
       const finalExpect = customVal || chosenExpectText;
@@ -2237,7 +2199,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `• Формат: ${formatLabel}\n` +
         (isOnline ? `• Ссылка Zoom: ${zoomJoinUrl}\n` : "") +
         `• Почта: ${clientEmail}\n` +
-        `• Телефон: ${clientPhone}\n` +
+        `• Telegram: ${clientTelegram}\n` +
         (chosenStateText ? `• Запрос: ${chosenStateText}\n` : "") +
         (finalExpect ? `• Ожидание: ${finalExpect}` : "")
       );
@@ -2255,17 +2217,17 @@ document.addEventListener("DOMContentLoaded", () => {
                 <button type="button" class="copy-zoom-btn" id="copyZoomUrlBtn">Скопировать</button>
               </div>
               <div style="font-size: 12.5px; color: var(--ink-soft); margin-top: 8px;">
-                Ссылка и приглашение отправлены на <strong>${clientEmail}</strong> (резервный номер: <strong>${clientPhone}</strong>).
+                Ссылка и приглашение отправлены на <strong>${clientEmail}</strong> (резервная связь в Telegram: <strong>${clientTelegram}</strong>).
               </div>
             </div>
           `
           : `
             <div class="zoom-pass-box">
               <div class="zoom-pass-header">
-                <span class="zoom-pass-badge">● Очный приём в центре Москвы</span>
+                <span class="zoom-pass-badge">● Очный приём в ЦАО</span>
               </div>
               <div style="font-size: 13.5px; color: var(--ink); line-height: 1.5;">
-                Слот <strong>${slotSummary}</strong> закреплён за вами. Точный адрес кабинета отправлен на <strong>${clientEmail}</strong> (резервный номер: <strong>${clientPhone}</strong>).
+                Слот <strong>${slotSummary}</strong> закреплён за вами. Точный адрес кабинета отправлен на <strong>${clientEmail}</strong> (резервная связь в Telegram: <strong>${clientTelegram}</strong>).
               </div>
             </div>
           `;
@@ -2302,19 +2264,24 @@ document.addEventListener("DOMContentLoaded", () => {
         if (icsBtn) {
           icsBtn.addEventListener("click", () => {
             const cleanDate = (chosenDateIso || "2026-10-27").replace(/-/g, "");
-            const hourStr = (chosenTimeSlot || "14:00").split(":")[0].padStart(2, "0");
-            const endHourStr = String(Number(hourStr) + 1).padStart(2, "0");
+            const [startH, startM] = (chosenTimeSlot || "14:00").split(":").map(Number);
+            const startTotalMins = (startH || 14) * 60 + (startM || 0);
+            const endTotalMins = startTotalMins + 75;
+            const startHourStr = String(Math.floor(startTotalMins / 60)).padStart(2, "0");
+            const startMinStr = String(startTotalMins % 60).padStart(2, "0");
+            const endHourStr = String(Math.floor(endTotalMins / 60)).padStart(2, "0");
+            const endMinStr = String(endTotalMins % 60).padStart(2, "0");
             const icsContent = [
               "BEGIN:VCALENDAR",
               "VERSION:2.0",
               "PRODID:-//Vera Shaw//Psychology Practice//RU",
               "BEGIN:VEVENT",
               `UID:${orderId}@verashaw.ru`,
-              `DTSTART:${cleanDate}T${hourStr}0000`,
-              `DTEND:${cleanDate}T${endHourStr}0000`,
+              `DTSTART:${cleanDate}T${startHourStr}${startMinStr}00`,
+              `DTEND:${cleanDate}T${endHourStr}${endMinStr}00`,
               "SUMMARY:Сессия с психологом Верой Шоу",
-              `DESCRIPTION:Формат: ${formatLabel}. ${isOnline ? "Ссылка на Zoom: " + zoomJoinUrl : "Очно в Москве"}`,
-              `LOCATION:${isOnline ? zoomJoinUrl : "Москва, кабинет Веры Шоу"}`,
+              `DESCRIPTION:Формат: ${formatLabel}. ${isOnline ? "Ссылка на Zoom: " + zoomJoinUrl : "Очно в ЦАО (Москва)"}`,
+              `LOCATION:${isOnline ? zoomJoinUrl : "Москва, ЦАО, кабинет Веры Шоу"}`,
               "END:VEVENT",
               "END:VCALENDAR"
             ].join("\r\n");
